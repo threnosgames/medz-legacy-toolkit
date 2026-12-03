@@ -1,0 +1,37 @@
+# Publish allowlist — MEDZ Legacy Toolkit
+
+Yayınlanan her yol burada açıkça listelenir. `git add` yalnız bu liste üzerinden
+yapılır; `git add .` kullanılmaz. Bu liste değiştirilecekse gerekçesi commit
+mesajına yazılır.
+
+## Yayınlanan
+
+| Yol | Neden |
+|---|---|
+| `app/` | kaynak kod (config, audioio, analysis, eq, engine, quality, device, cli, ui) |
+| `tests/` | kabul testleri; salt sentetik çalışır, gerçek cihaz testleri env'e bağlı |
+| `docs/` | anonimleştirilmiş teknik dokümantasyon (kurulum, DSP notları, HASH72) |
+| `scripts/ipod-algila.ps1` | salt okunur cihaz algılama; kişisel veri içermez |
+| `licenses/` | üçüncü taraf lisans metinleri + `licenses.json` kayıt tablosu |
+| `profiles/` | AutoEq MIT lisanslı ATH-M40x profil dosyaları + kataloq |
+| `README.md`, `README_TR.md` | İngilizce ana dokümantasyon + Türkçe sürüm |
+| `LICENSE` | GPL-3.0-or-later |
+| `THIRD_PARTY_NOTICES.md` | lisans yükümlülükleri ve atıflar |
+| `.gitignore` | kişisel/çıktı/binary dosyalarını dışarıda tutar |
+| `config.example.json` | kişisel-olmayan yapılandırma şablonu |
+| `requirements.txt` | test edilmiş Python bağımlılıkları |
+| `Baslat-MEDZ-Legacy-Toolkit.vbs` | konsolsuz başlatıcı; yol script konumundan gelir |
+| `examples/` (json/csv/md/py) | tamamen sentetik örnek raporlar |
+| `PUBLISH_ALLOWLIST.txt` | bu liste |
+
+## Yayın dışı (gitignore)
+
+`config.json`, `reports/`, `output/`, `input/`, `tools/` (iOpenPod binary+zip,
+~469 MB), `devlog/`, `.venv/`, `__pycache__/`, log/cache, torrent dosyaları,
+gerçek müzik dosyaları ve gerçek cihaz yedekleri.
+
+## Yayın öncesi kontroller
+
+`git grep --cached -I` ile taranır: kullanıcı adı, kişisel mutlak yollar,
+sürücü harfleri, cihaz tanımlayıcıları, anahtar/token desenleri, e-posta
+adresleri, 100 MB+ dosyalar, sembolik bağlantılar, üçüncü taraf binary.

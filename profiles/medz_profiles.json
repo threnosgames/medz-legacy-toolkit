@@ -1,0 +1,183 @@
+{
+  "profiles": [
+    {
+      "id": "autoeq_m40x_peq",
+      "name": "ATH-M40x — AutoEq parametrik EQ (oratory1990 ölçümü)",
+      "kind": "peq",
+      "source": "AutoEq master / results/oratory1990/over-ear/Audio-Technica ATH-M40x",
+      "source_url": "https://github.com/jaakkopasanen/AutoEq/tree/master/results/oratory1990/over-ear",
+      "target": "Harman over-ear (rev.2) hedef eğrisi",
+      "verified": true,
+      "enabled": true,
+      "preamp_db": -5.6,
+      "filters": [
+        {
+          "kind": "lowshelf",
+          "fc": 105.0,
+          "gain_db": 17.6,
+          "q": 0.7
+        },
+        {
+          "kind": "peaking",
+          "fc": 48.0,
+          "gain_db": -16.9,
+          "q": 0.29
+        },
+        {
+          "kind": "peaking",
+          "fc": 348.0,
+          "gain_db": 6.0,
+          "q": 0.87
+        },
+        {
+          "kind": "peaking",
+          "fc": 5150.0,
+          "gain_db": 3.3,
+          "q": 4.1
+        },
+        {
+          "kind": "peaking",
+          "fc": 2979.0,
+          "gain_db": 1.8,
+          "q": 1.99
+        },
+        {
+          "kind": "highshelf",
+          "fc": 10000.0,
+          "gain_db": -6.9,
+          "q": 0.7
+        },
+        {
+          "kind": "peaking",
+          "fc": 1378.0,
+          "gain_db": -1.4,
+          "q": 2.13
+        },
+        {
+          "kind": "peaking",
+          "fc": 796.0,
+          "gain_db": 0.6,
+          "q": 1.67
+        },
+        {
+          "kind": "peaking",
+          "fc": 6306.0,
+          "gain_db": 1.6,
+          "q": 5.1
+        },
+        {
+          "kind": "peaking",
+          "fc": 2225.0,
+          "gain_db": 0.8,
+          "q": 3.7
+        }
+      ],
+      "notes": "AutoEq'nun ürettiği PEQ; oratory1990'ın kendi paylaştığı PEQ ile aynı şey değildir.",
+      "verified_scope": "dosya bütünlüğü ve filtre zinciri uygulaması doğrulandı; ölçümün mutlak doğruluğu bağımsız doğrulanmadı"
+    },
+    {
+      "id": "autoeq_m40x_fir_44100",
+      "name": "ATH-M40x — AutoEq minimum-phase FIR (44.1 kHz)",
+      "kind": "fir",
+      "source": "AutoEq master convolution dosyası",
+      "source_url": "https://github.com/jaakkopasanen/AutoEq",
+      "target": "Harman over-ear (rev.2) hedef eğrisi",
+      "verified": true,
+      "enabled": true,
+      "preamp_db": 0.0,
+      "filters": [],
+      "ir_path": "profiles/Audio-Technica ATH-M40x minimum phase 44100Hz.wav",
+      "notes": "IR 16-bit çözünürlüklü; convolution float64 yapılır. PEQ ile birlikte uygulanmaz.",
+      "verified_scope": "dosya bütünlüğü ve filtre zinciri uygulaması doğrulandı; ölçümün mutlak doğruluğu bağımsız doğrulanmadı"
+    },
+    {
+      "id": "autoeq_m40x_fir_48000",
+      "name": "ATH-M40x — AutoEq minimum-phase FIR (48.0 kHz)",
+      "kind": "fir",
+      "source": "AutoEq master convolution dosyası",
+      "source_url": "https://github.com/jaakkopasanen/AutoEq",
+      "target": "Harman over-ear (rev.2) hedef eğrisi",
+      "verified": true,
+      "enabled": false,
+      "preamp_db": 0.0,
+      "filters": [],
+      "ir_path": "profiles/Audio-Technica ATH-M40x minimum phase 48000Hz.wav",
+      "notes": "IR 16-bit çözünürlüklü; convolution float64 yapılır. PEQ ile birlikte uygulanmaz.",
+      "verified_scope": "dosya bütünlüğü ve filtre zinciri uygulaması doğrulandı; ölçümün mutlak doğruluğu bağımsız doğrulanmadı"
+    },
+    {
+      "id": "oratory1990_v29_candidate",
+      "name": "ATH-M40x — oratory1990 v2.9 aday tablosu (DOĞRULANMADI)",
+      "kind": "peq",
+      "source": "Kullanıcıdan gelen v2.9 tablosu — kaynak doğrulanamadı",
+      "source_url": "",
+      "target": "belirtilmemiş",
+      "verified": false,
+      "enabled": false,
+      "preamp_db": -5.1,
+      "filters": [
+        {
+          "kind": "peaking",
+          "fc": 54,
+          "gain_db": -5.9,
+          "q": 0.7
+        },
+        {
+          "kind": "lowshelf",
+          "fc": 105,
+          "gain_db": 5.5,
+          "q": 0.71
+        },
+        {
+          "kind": "peaking",
+          "fc": 155,
+          "gain_db": -5.5,
+          "q": 0.77
+        },
+        {
+          "kind": "peaking",
+          "fc": 330,
+          "gain_db": 3.3,
+          "q": 1.0
+        },
+        {
+          "kind": "peaking",
+          "fc": 1500,
+          "gain_db": -2.0,
+          "q": 1.4
+        },
+        {
+          "kind": "highshelf",
+          "fc": 2000,
+          "gain_db": 2.0,
+          "q": 0.71
+        },
+        {
+          "kind": "peaking",
+          "fc": 4400,
+          "gain_db": -1.6,
+          "q": 6.0
+        },
+        {
+          "kind": "peaking",
+          "fc": 8300,
+          "gain_db": -5.5,
+          "q": 5.0
+        },
+        {
+          "kind": "highshelf",
+          "fc": 9000,
+          "gain_db": -5.0,
+          "q": 0.71
+        }
+      ],
+      "notes": "Birincil kaynak (r/oratory1990 wiki / Drive bağlantısı) bu ortamda okunamadı. Doğrulanana kadar varsayılan kapalı; açılırsa kullanıcı onayıyla. Kaynak/ölçüm zinciri doğrulanamadığı için varsayılan kapalı; yalnız kullanıcı açıkça etkinleştirirse uygulanır.",
+      "verified_scope": "bağımsız doğrulama yok; bu nedenle varsayılan olarak devre dışı"
+    }
+  ],
+  "notes": [
+    "PEQ ve FIR aynı anda uygulanmaz.",
+    "Preamp yalnız PEQ zincirinde uygulanır; FIR'da IR kazanç düzeltmesi tek başına uygulanır.",
+    "Ölçüm profili yeni pedler ve kişisel kulak anatomisi nedeniyle birebir kalibrasyon değildir."
+  ]
+}

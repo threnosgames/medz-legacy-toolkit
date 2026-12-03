@@ -1,0 +1,45 @@
+# Örnek üretiminin geçici dosyaları (yalnız sonuç dosyaları yayınlanır)
+examples/.gen/
+examples/audio/
+
+# Kişisel yapılandırma — yayınlanmaz
+config.json
+MEDZ_CONFIG
+
+# Çalışma çıktıları ve kişisel veri taşıyıcıları
+reports/
+output/
+input/
+*.torrent
+*.log
+*.tmp
+.tmp/
+
+# Üçüncü taraf binary ve arşivler (lisans gereği dağıtılmaz)
+tools/
+
+# Kişisel/ham geliştirme günlüğü
+devlog/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+build/
+dist/
+*.egg-info/
+
+# Editör / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+
+# Test ürettikleri (sentetik bile olsa depoya girmez, betikle üretilir)
+tests/*.wav
+tests/*.flac
+tests/*.m4a
+tests/*.png

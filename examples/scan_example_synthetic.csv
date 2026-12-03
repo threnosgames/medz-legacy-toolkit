@@ -1,0 +1,4 @@
+﻿path,codec,sample_rate,bit_depth,channels,duration,bitrate,size,lufs_i,lra,true_peak_db,peak_db,clipped_samples,dr_db,hf_vs_ref_db,rolloff_hz,has_cover,class
+examples/audio/synthetic_tone_441_16.wav,pcm_s16le,44100,16,2,1.5,1411200,264644,-7.9,0.0,-5.246908,-5.2344867941764,0,5.069324009297748,0.07996495316939445,22050.0,False,KAYNAĞI DOĞRULANMADI (kayıpsız format)
+examples/audio/synthetic_tone_96_24.wav,pcm_s32le,96000,32,2,1.5,6144000,1152044,-54.7,0.0,-53.351606,-53.38622060753349,0,5.081697665468368,-0.33110275357080354,48000.0,False,KAYNAĞI DOĞRULANMADI (kayıpsız format)
+examples/audio/synthetic_tone_alac.m4a,alac,44100,16,2,1.5,974485,183518,-7.9,0.0,-5.246908,-5.2344867941764,0,5.069324009297748,0.07996495316939445,22050.0,False,KAYNAĞI DOĞRULANMADI (kayıpsız format)

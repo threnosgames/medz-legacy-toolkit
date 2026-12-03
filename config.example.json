@@ -1,0 +1,18 @@
+{
+  "ffmpeg_dir": "",
+  "ffmpeg_exe": "",
+  "backup_dir": "",
+  "ipod_drive": "",
+  "iopenpod_exe": "",
+  "iopenpod_zip": "",
+  "ps_script": "",
+  "_notes": {
+    "kullanim": "Bu dosyayi config.json olarak kopyala (proje koku) veya MEDZ_CONFIG ortam degiskeniyle goster. bos string = otomatik kesif / varsayilan yok.",
+    "ffmpeg_dir": "FFmpeg ve ffprobe'un bulundugu klasor. Bos ise PATH ve yaygin Windows kurulum yollari denenir.",
+    "ffmpeg_exe": "Tam ffmpeg.exe yolu; ffmpeg_dir'den once gelir. MEDZ_FFMPEG ortam degiskeni de ayni isi yapar.",
+    "backup_dir": "iPod yedeginin bulundugu klasor (iPod_Control yapisi). Otomatik varsayilmaz; bos kalirsa DEVICE MANAGER yolu senden sorar.",
+    "ipod_drive": "iPod surucu harfi (ornek G). Bos ise salt okunur otomatik algilama yapilir.",
+    "iopenpod_exe": "iOpenPod.exe yolu. iOpenPod ayrica indirilir, bu depoya gomulmez: https://github.com/TheRealSavi/iOpenPod",
+    "ps_script": "Salt okunur iPod algilama betigi. Bos ise scripts/ipod-algila.ps1, yoksa tools/ipod-algila.ps1 kullanilir."
+  }
+}

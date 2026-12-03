@@ -1,0 +1,6 @@
+# MEDZ Legacy Toolkit — test edilmiş sürümler (Python 3.11.18, Windows)
+# FFmpeg pip paketi DEĞİLDİR: harici FFmpeg/ffprobe kurulumu gerekir (docs/INSTALL.md).
+# tkinter stdlib'tedir; Windows'ta Python kurulumunda "tcl/tk" bileşeni seçilmelidir.
+numpy==2.4.6
+scipy==1.17.1
+mutagen==1.48.1

@@ -1,0 +1,76 @@
+{
+  "project": "MEDZ Legacy Toolkit",
+  "project_license": "GPL-3.0-or-later",
+  "tested_python": "3.11.18",
+  "tested_platform": "Windows 11 x64",
+  "components": [
+    {
+      "name": "NumPy",
+      "version": "2.4.6",
+      "license": "BSD-3-Clause",
+      "source": "https://github.com/numpy/numpy",
+      "usage": "imported library",
+      "license_file": "licenses/numpy_LICENSE.txt",
+      "license_sha256": "a71740d1db015fd7e9d03304554231e47d5bd4712d7e9d43c14164219828db20"
+    },
+    {
+      "name": "SciPy",
+      "version": "1.17.1",
+      "license": "BSD-3-Clause",
+      "source": "https://github.com/scipy/scipy",
+      "usage": "imported library",
+      "license_file": "licenses/scipy_LICENSE.txt",
+      "license_sha256": "221e59f5e910fd7f94e44f0dac77436a11338c285c6346232e4a850a50da0e94"
+    },
+    {
+      "name": "Mutagen",
+      "version": "1.48.1",
+      "license": "GPL-2.0-or-later",
+      "source": "https://github.com/quodlibet/mutagen",
+      "usage": "imported library (metadata + album art)",
+      "license_file": "licenses/mutagen_COPYING.txt",
+      "license_sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643",
+      "compatibility": "GPL-2.0-or-later permits the combined work under GPL-3.0-or-later; full source is distributed with the program."
+    },
+    {
+      "name": "AutoEq (ATH-M40x profile files)",
+      "version": "master",
+      "license": "MIT",
+      "source": "https://github.com/jaakkopasanen/AutoEq",
+      "usage": "profile data files in profiles/",
+      "license_file": "licenses/AutoEq_LICENSE.txt",
+      "license_sha256": "a6e96e96a51b5bd7df0b926c325f7cef267064bc4b3c013a61a7565521a6a77a"
+    },
+    {
+      "name": "FFmpeg / ffprobe",
+      "version": "external, user-supplied",
+      "license": "LGPL-3.0 or GPL-3.0 depending on the user's build",
+      "source": "https://ffmpeg.org",
+      "usage": "external subprocess; not bundled, not modified",
+      "distribution": "not shipped"
+    },
+    {
+      "name": "iOpenPod",
+      "version": "2.1.4",
+      "license": "GPL-3.0-only",
+      "source": "https://github.com/TheRealSavi/iOpenPod",
+      "usage": "separate program launched by the user; no code copied, no fork, no linking",
+      "license_file": "licenses/iOpenPod_LICENSE.txt",
+      "license_sha256": "79aea2d1cc8b805afa277a0f6a44ae03c18d531290dfdb2a5e289b13ae20ebc2",
+      "distribution": "not shipped (tools/ is gitignored)"
+    }
+  ],
+  "profile_file_hashes": {
+    "profiles/Audio-Technica ATH-M40x ParametricEQ.txt": "7f89b95d7c0e253f5d556d189d6261997ae305f3582261c741e31070961d9e24",
+    "profiles/Audio-Technica ATH-M40x GraphicEQ.txt": "76f703ecd7df3fd09877826d4d093cdad9f8d18cb2a7a5e2d44a1910d99f7590",
+    "profiles/Audio-Technica ATH-M40x FixedBandEQ.txt": "f396b55126a77940b0955a44bde0644c98ae11b84d95f5d5c37f0180e8c790b7",
+    "profiles/Audio-Technica ATH-M40x.csv": "c529c71d4e5bb8968093704d636388f14cdcf204c6da9cc04c6532ddac3723ec",
+    "profiles/Audio-Technica ATH-M40x minimum phase 44100Hz.wav": "5d6da6ae6d7dd772329c4704a1a558aa5eecfe9f09b3a87504590dec319cdcd5",
+    "profiles/Audio-Technica ATH-M40x minimum phase 48000Hz.wav": "dd70ed82aa6861d8dce68199a8fdf858716488c439b97fb9a6773769c807d469"
+  },
+  "verification_notes": [
+    "License texts and hashes recorded from the files actually used (venv site-packages metadata and upstream repositories).",
+    "FFmpeg license depends on the user's own build; this project neither ships nor links FFmpeg.",
+    "No Apple code or proprietary assets are included; no DRM/protection circumvention is implemented."
+  ]
+}
