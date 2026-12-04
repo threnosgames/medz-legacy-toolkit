@@ -99,10 +99,11 @@ yolun hakkında hiçbir şey varsayılmaz. `config.json` gitignore'dadır.
 
 ## Lisans
 
-GPL-3.0-or-later. Bkz. [LICENSE](LICENSE). Üçüncü taraf bileşenler kendi
-lisanslarını korur; yükümlülükler ve sha256 kayıtları
+GPL-3.0-or-later. Bkz. [LICENSE](LICENSE) (birebir FSF metni). Üçüncü taraf
+bileşenler kendi lisanslarını korur; yükümlülükler ve sha256 kayıtları
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) ve `licenses/licenses.json`
-içindedir. iOpenPod binary'leri burada dağıtılmaz.
+içindedir. Her kaynak dosya `SPDX-License-Identifier: GPL-3.0-or-later` başlığı
+taşır. iOpenPod binary'leri burada dağıtılmaz.
 
 ---
 

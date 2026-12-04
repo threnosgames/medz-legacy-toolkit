@@ -1,3 +1,13 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# This file is part of MEDZ Legacy Toolkit.
+# Copyright (C) 2026 Threnos Games
+#
+# This program is free software: you can redistribute it and/or modify
+# it under the terms of the GNU General Public License as published by
+# the Free Software Foundation, either version 3 of the License, or
+# (at your option) any later version.
+#
+# See the LICENSE file for the full license text.
 # iPod mantıksal sürücü algılama — salt okunur. Hiçbir yazma yapmaz.
 # Get-Disk / Get-Partition / Get-Volume kullanılır; Win32_DiskPartition association'ı
 # çıkarılabilir USB medyada boş dönebiliyordu (kanıt: "mantıksal sürücüye bağlı değil").

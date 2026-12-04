@@ -98,10 +98,12 @@ drive letters or FFmpeg location. `config.json` is gitignored.
 
 ## License
 
-GPL-3.0-or-later. See [LICENSE](LICENSE). Third-party components keep their own
-licenses; obligations and hashes are recorded in
+GPL-3.0-or-later. See [LICENSE](LICENSE) (verbatim FSF text). Third-party
+components keep their own licenses; obligations and hashes are recorded in
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) and
-`licenses/licenses.json`. iOpenPod binaries are **not** distributed here.
+`licenses/licenses.json`. Every source file carries a
+`SPDX-License-Identifier: GPL-3.0-or-later` header. iOpenPod binaries are
+**not** distributed here.
 
 ---
 
