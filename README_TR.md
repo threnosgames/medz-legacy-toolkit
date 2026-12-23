@@ -54,6 +54,7 @@ cd medz-legacy-toolkit
 python -m venv .venv && .venv\Scripts\activate
 pip install -r requirements.txt
 copy config.example.json config.json     # FFmpeg yolu ve yedek klasörünü yaz
+$env:PYTHONPATH = "app"                  # Python medz paketini bulsun
 .venv\Scripts\python -m medz.cli config  # yapılandırma + FFmpeg durumu
 .venv\Scripts\pythonw app\main.py        # arayüz, konsol penceresi yok
 ```

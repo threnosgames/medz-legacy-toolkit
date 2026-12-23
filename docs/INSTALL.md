@@ -20,6 +20,7 @@ python -m venv .venv
 pip install -r requirements.txt
 
 copy config.example.json config.json      # edit the paths in it
+$env:PYTHONPATH = "app"                  # lets Python find the medz package
 .venv\Scripts\python -m medz.cli config    # prints config + FFmpeg status
 ```
 
@@ -49,6 +50,7 @@ the repository location, so it works wherever you clone it).
 ## CLI
 
 ```powershell
+$env:PYTHONPATH = "app"                  # lets Python find the medz package
 .venv\Scripts\python -m medz.cli config
 .venv\Scripts\python -m medz.cli scan "D:/music" --deep --limit 50
 .venv\Scripts\python -m medz.cli convert song.wav --profile reference --out output/reference

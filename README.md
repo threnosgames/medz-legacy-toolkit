@@ -54,6 +54,7 @@ cd medz-legacy-toolkit
 python -m venv .venv && .venv\Scripts\activate
 pip install -r requirements.txt
 copy config.example.json config.json     # set your FFmpeg path / backup folder
+$env:PYTHONPATH = "app"                  # lets Python find the medz package
 .venv\Scripts\python -m medz.cli config  # shows config + FFmpeg status
 .venv\Scripts\pythonw app\main.py        # GUI, no console window
 ```
